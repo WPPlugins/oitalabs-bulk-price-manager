@@ -1,0 +1,51 @@
+/* Toplu Fiyat Yönetimi — yalnızca bu ekrana özgü yerleşim. Ortak bileşenler assets/oui/oui-admin.css içinde. */
+
+/* toplu işlem formu */
+.olbpm-bulk-grid { display: grid; grid-template-columns: minmax(210px, 1fr) minmax(220px, 1.15fr) minmax(220px, 1.15fr) minmax(150px, .65fr); gap: 16px; align-items: end; }
+.olbpm-bulk-actions { display: flex; align-items: center; gap: 14px; margin-top: 18px; flex-wrap: wrap; }
+.olbpm-preview-note { margin: 4px 0 14px; color: var(--oui-muted); font-size: 12px; line-height: 1.55; }
+.olbpm-preview-table td:first-child { min-width: 200px; }
+.olbpm-preview-table td, .olbpm-preview-table th { white-space: nowrap; }
+.olbpm-preview-table td:first-child { white-space: normal; }
+.olbpm-preview-actions, .olbpm-job-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 14px; }
+.olbpm-job-panel .oui-progress { margin-top: 6px; }
+.olbpm-job-stats { display: flex; gap: 18px; flex-wrap: wrap; margin: 12px 0 8px; color: var(--oui-muted); font-size: 12px; }
+.olbpm-job-stats strong { color: var(--oui-fg); font-variant-numeric: tabular-nums; }
+.olbpm-job-finished { color: var(--oui-ok); font-size: 13px; }
+.olbpm-error-list li span { color: var(--oui-muted); }
+.olbpm-error-list li p { margin-top: 2px; color: var(--oui-fg2); }
+
+/* ürün tablosu */
+.olbpm-table-filters { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+.olbpm-filter-category { display: flex; align-items: center; gap: 8px; color: var(--oui-muted); font-size: 12px; }
+.olbpm-filter-category select { min-width: 190px; max-width: 280px; }
+.olbpm-th-help { display: inline-flex; align-items: center; gap: 4px; }
+.olbpm-table .olbpm-name-cell { min-width: 240px; }
+.olbpm-product-name { color: var(--oui-fg); font-size: 13px; font-weight: 600; text-decoration: none; }
+.olbpm-product-name:hover { text-decoration: underline; text-decoration-color: var(--oui-neon); text-underline-offset: 3px; }
+.olbpm-product-meta { display: block; margin-top: 3px; color: var(--oui-muted); font-size: 11px; line-height: 1.35; }
+.olbpm-price-column, .olbpm-price-cell { width: 190px; min-width: 160px; }
+.oui .olbpm-price-input { max-width: 180px; min-height: 36px; font-variant-numeric: tabular-nums; }
+.olbpm-row-status-column { width: 170px; min-width: 140px; }
+.olbpm-row-status { max-width: 170px; }
+.olbpm-table-footer { display: flex; align-items: center; justify-content: space-between; gap: 15px; padding-top: 14px; font-size: 12px; }
+
+/* ayarlar */
+.olbpm-settings-form { max-width: 980px; }
+.olbpm-settings-guide ul { margin: 0; padding-left: 18px; list-style: disc; }
+.olbpm-settings-guide li { margin: 8px 0; color: var(--oui-fg2); font-size: 13px; line-height: 1.6; }
+.olbpm-settings-footer { justify-content: flex-end; padding-bottom: 10px; }
+
+@media (max-width: 1100px) {
+  .olbpm-bulk-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 782px) {
+  .olbpm-bulk-grid { grid-template-columns: minmax(0, 1fr); }
+  .olbpm-products-heading { flex-direction: column; }
+  .olbpm-products-heading .oui-actions { width: 100%; justify-content: space-between; }
+  .olbpm-table-filters { align-items: stretch; }
+  .olbpm-filter-category { flex: 1 1 100%; justify-content: space-between; }
+  .olbpm-filter-category select { flex: 1; max-width: none; }
+  .olbpm-table-footer { flex-direction: column; align-items: flex-start; }
+  .olbpm-settings-footer { justify-content: stretch; }
+}
